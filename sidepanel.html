@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>SideNote</title>
+    <link rel="stylesheet" href="src/sidepanel.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <img src="assets/icons/mark.svg" alt="" width="24" height="24" />
+        <span>SideNote</span>
+      </div>
+      <div class="header-actions">
+        <button id="import-button" class="icon-button" type="button" title="Import Google Keep JSON" aria-label="Import Google Keep JSON" data-i18n-label="importKeep">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
+        </button>
+        <button id="export-button" class="icon-button" type="button" title="Export backup" aria-label="Export backup" data-i18n-label="exportBackup">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4M5 20h14"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="context-block" aria-label="Current context" data-i18n-label="currentContext">
+        <span class="eyebrow" data-i18n="currentSite">CURRENT SITE</span>
+        <strong id="context-label" data-i18n="loading">Loading…</strong>
+      </section>
+
+      <nav class="tabs" aria-label="Content type" data-i18n-label="contentType">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="notes"><span data-i18n="notes">Notes</span> <span id="notes-count">0</span></button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="todos"><span data-i18n="todos">Todos</span> <span id="todos-count">0</span></button>
+      </nav>
+
+      <div class="toolbar">
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          <span class="sr-only" data-i18n="search">Search</span>
+          <input id="search-input" type="search" placeholder="Search" data-i18n-placeholder="search" autocomplete="off" />
+        </label>
+        <button id="add-button" class="primary-button" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span data-i18n="newNote">New note</span>
+        </button>
+      </div>
+
+      <div class="scope-row" role="group" aria-label="Filter by scope" data-i18n-label="filterByScope">
+        <button class="scope-chip is-active" type="button" data-view="all" data-i18n="relevant">Relevant</button>
+        <button class="scope-chip" type="button" data-view="global" data-i18n="global">Global</button>
+        <button class="scope-chip" type="button" data-view="domain" data-i18n="domain">Domain</button>
+        <button class="scope-chip" type="button" data-view="page" data-i18n="page">Page</button>
+      </div>
+
+      <section id="content-list" class="content-list" aria-live="polite"></section>
+    </main>
+
+    <dialog id="editor-dialog">
+      <form id="editor-form" method="dialog">
+        <div class="dialog-header">
+          <h2 id="editor-title">New note</h2>
+          <button class="icon-button" value="cancel" formmethod="dialog" type="submit" aria-label="Close" data-i18n-label="close">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <input id="item-id" type="hidden" />
+        <label id="note-title-field" class="field">
+          <span data-i18n="title">Title</span>
+          <input id="note-title-input" maxlength="160" placeholder="A clear title" data-i18n-placeholder="titlePlaceholder" />
+        </label>
+        <label class="field">
+          <span id="body-label" data-i18n="note">Note</span>
+          <textarea id="item-body-input" rows="8" maxlength="20000" placeholder="Write something useful…" data-i18n-placeholder="bodyPlaceholder"></textarea>
+        </label>
+        <label class="field">
+          <span data-i18n="saveFor">Save for</span>
+          <select id="scope-select">
+            <option value="global" data-i18n="everywhere">Everywhere</option>
+            <option value="domain" data-i18n="thisDomain">This domain</option>
+            <option value="page" data-i18n="thisExactPage">This exact page path</option>
+          </select>
+        </label>
+        <div class="dialog-actions">
+          <button class="text-button" value="cancel" formmethod="dialog" type="submit" data-i18n="cancel">Cancel</button>
+          <button id="save-button" class="primary-button" value="default" type="submit" data-i18n="save">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <input id="keep-files" type="file" accept="application/json,.json" multiple webkitdirectory directory hidden />
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="src/sidepanel.js"></script>
+  </body>
+</html>

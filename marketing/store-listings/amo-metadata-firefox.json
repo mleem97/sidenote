@@ -1,0 +1,20 @@
+{
+  "version": {
+    "license": "MIT",
+    "release_notes": {
+      "en-US": "Adds the complete SideNote release kit, refined automatic light/dark presentation, and aligned multi-browser documentation.",
+      "de": "Ergänzt das vollständige SideNote-Release-Kit, eine verfeinerte automatische Hell-/Dunkel-Darstellung und abgestimmte Mehrbrowser-Dokumentation.",
+      "es": "Añade localización en cuatro idiomas, detección del navegador y documentación coordinada para varias aplicaciones.",
+      "fr": "Ajoute la localisation en quatre langues, la détection du navigateur et une documentation multi-application harmonisée."
+    }
+  },
+  "categories": {
+    "firefox": ["tabs", "other"]
+  },
+  "summary": {
+    "en-US": "Private notes and todos for every site, domain, or exact page path.",
+    "de": "Private Notizen und Todos für jede Website, Domain oder den exakten Seitenpfad.",
+    "es": "Notas privadas y tareas para cada sitio, dominio o ruta de página exacta.",
+    "fr": "Notes privées et tâches pour chaque site, domaine ou chemin de page exact."
+  }
+}
