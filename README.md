@@ -22,6 +22,14 @@ Everything remains in the browser profile. SideNote has no server, account, anal
 - Dependency-free extension runtime. The landing page is maintained separately in [mleem97/sidenote-web](https://github.com/mleem97/sidenote-web).
 - Opera is intentionally unsupported.
 
+## Official store listings
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/sidenote/pjibgmpfbfekpggdjhfgnbbfceacpcdp)
+- [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/sidenotes/)
+- [Thunderbird Add-ons](https://addons.thunderbird.net/de/thunderbird/addon/sidenote/)
+
+Microsoft Edge Add-ons is not linked here until its canonical listing URL is available.
+
 ## Download artifacts
 
 Running `npm run package` creates:
