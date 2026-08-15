@@ -2,10 +2,10 @@
   "version": {
     "license": "MIT",
     "release_notes": {
-      "en-US": "Adds the complete SideNote release kit, refined automatic light/dark presentation, and aligned multi-browser documentation.",
-      "de": "Ergänzt das vollständige SideNote-Release-Kit, eine verfeinerte automatische Hell-/Dunkel-Darstellung und abgestimmte Mehrbrowser-Dokumentation.",
-      "es": "Añade localización en cuatro idiomas, detección del navegador y documentación coordinada para varias aplicaciones.",
-      "fr": "Ajoute la localisation en quatre langues, la détection du navigateur et une documentation multi-application harmonisée."
+      "en-US": "Removes Chromium-only background code from Mozilla packages and aligns Firefox's minimum version with Mozilla's data-collection manifest support.",
+      "de": "Entfernt Chromium-spezifischen Hintergrundcode aus den Mozilla-Paketen und gleicht die Firefox-Mindestversion an Mozillas Manifest-Unterstützung für Datenerklärungen an.",
+      "es": "Elimina el código de fondo exclusivo de Chromium de los paquetes de Mozilla y ajusta la versión mínima de Firefox al soporte del manifiesto de datos de Mozilla.",
+      "fr": "Retire le code d’arrière-plan réservé à Chromium des paquets Mozilla et aligne la version minimale de Firefox sur la prise en charge des déclarations de données."
     }
   },
   "categories": {

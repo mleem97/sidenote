@@ -5,7 +5,7 @@
   "default_locale": "en",
   "author": "Marvin Lee Meyer — Meyer Media",
   "homepage_url": "https://sidenote.meyermedia.eu/",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "__MSG_extensionDescription__",
   "permissions": [
     "storage",
@@ -41,7 +41,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "sidenote@meyermedia.eu",
-      "strict_min_version": "140.0",
+      "strict_min_version": "142.0",
       "data_collection_permissions": {
         "required": ["none"]
       }

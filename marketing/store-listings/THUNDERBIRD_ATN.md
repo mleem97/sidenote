@@ -1,4 +1,4 @@
-# Thunderbird Add-ons listing — SideNote 1.3.0
+# Thunderbird Add-ons listing — SideNote 1.3.1
 
 Thunderbird requires its own package because it does not support Firefox’s `sidebar_action` API. SideNote therefore opens from a toolbar action in a dedicated popup. Firefox and Thunderbird cannot be one package without compromising the native Firefox sidebar experience.
 
@@ -13,7 +13,7 @@ Thunderbird requires its own package because it does not support Firefox’s `si
 - Privacy policy: `https://sidenote.meyermedia.eu/privacy`
 - Support email: `info@meyermedia.eu`
 
-Upload `sidenote-thunderbird-1.3.0.xpi`. Listing screenshots are uploaded separately to addons.thunderbird.net and are not embedded in the XPI. Use `thunderbird-01-todos-dark.png` as the first image, followed by the Keep import and automatic-theme images.
+Upload `sidenote-thunderbird-1.3.1.xpi`. Listing screenshots are uploaded separately to addons.thunderbird.net and are not embedded in the XPI. Use `thunderbird-01-todos-dark.png` as the first image, followed by the Keep import and automatic-theme images.
 
 Reviewer note:
 

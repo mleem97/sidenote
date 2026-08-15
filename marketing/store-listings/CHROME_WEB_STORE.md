@@ -1,4 +1,4 @@
-# Chrome Web Store listing — SideNote 1.3.0
+# Chrome Web Store listing — SideNote 1.3.1
 
 Use the English text as the default listing. Add the German localization below as a second locale. Store screenshots are uploaded in the Developer Dashboard; they do **not** belong in the extension ZIP.
 

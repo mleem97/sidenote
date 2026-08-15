@@ -29,7 +29,7 @@ No actionable P0, P1, or P2 differences remain. The implementation preserves the
 - Confirmed Chrome/Chromium and Microsoft Edge entries in the Chromium dropdown.
 - Confirmed Firefox and Thunderbird entries in the Mozilla dropdown.
 - Confirmed separate Chrome Web Store, Edge Add-ons, Firefox Add-ons, and Thunderbird Add-ons links.
-- Confirmed automatic Chrome detection and the matching `sidenote-chromium-1.3.0.zip` hero download.
+- Confirmed automatic Chrome detection and the matching versioned Chromium hero download.
 - Confirmed DE, EN, ES, and FR language switching, persistence, translated legal pages, and synchronized document language metadata.
 - Opened `/privacy` and verified the supervisory-authority section.
 - Opened `/support` and verified the Thunderbird compatibility explanation.

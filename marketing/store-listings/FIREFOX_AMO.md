@@ -1,4 +1,4 @@
-# Firefox Add-ons listing — SideNote 1.3.0
+# Firefox Add-ons listing — SideNote 1.3.1
 
 Screenshots are listing media uploaded separately on AMO. They do not belong inside the XPI. The XPI contains only the manifest-declared extension icons.
 
@@ -15,7 +15,7 @@ Screenshots are listing media uploaded separately on AMO. They do not belong ins
 - Experimental: `No`
 - Default locale: `English (en-US)`; add `German (de)` localization.
 
-Use the matching descriptions from `CHROME_WEB_STORE.md`. Upload `sidenote-firefox-1.3.0.xpi`; AMO must sign it for persistent installation in standard Firefox.
+Use the matching descriptions from `CHROME_WEB_STORE.md`. Upload `sidenote-firefox-1.3.1.xpi`; AMO must sign it for persistent installation in standard Firefox.
 
 Reviewer notes:
 

@@ -28,6 +28,9 @@ async function validateManifest(filename, browser) {
   if (browser === "firefox" && manifest.browser_specific_settings?.gecko?.data_collection_permissions?.required?.[0] !== "none") {
     errors.push(`${filename}: Firefox no-data declaration is required`);
   }
+  if (browser === "firefox" && Number.parseFloat(manifest.browser_specific_settings?.gecko?.strict_min_version) < 142) {
+    errors.push(`${filename}: Firefox 142+ is required for data_collection_permissions on desktop and Android validation`);
+  }
 
   const referencedFiles = [
     manifest.side_panel?.default_path,

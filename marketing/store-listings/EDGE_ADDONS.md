@@ -1,4 +1,4 @@
-# Microsoft Edge Add-ons listing — SideNote 1.3.0
+# Microsoft Edge Add-ons listing — SideNote 1.3.1
 
 - Name: `SideNote`
 - Short description: `Private notes and todos for every site, domain, or exact page path.`
@@ -9,7 +9,7 @@
 - Mature content: `No`
 - Search terms: `notes`, `todo`, `sidebar`, `productivity`, `local`, `private`, `keep import`
 
-Use the English description from `CHROME_WEB_STORE.md`. Upload `sidenote-edge-1.3.0.zip`.
+Use the English description from `CHROME_WEB_STORE.md`. Upload `sidenote-edge-1.3.1.zip`.
 
 Graphic assets:
 

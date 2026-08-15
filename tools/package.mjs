@@ -28,20 +28,34 @@ await Promise.all([
 ]);
 const extensionFiles = ["_locales", "assets", "src", "sidepanel.html", "LICENSE"];
 
-async function makeBrowserPackage({ manifestName, destination }) {
+async function makeBrowserPackage({ manifestName, destination, exclude = [] }) {
   const stage = resolve(stageRoot, basename(destination));
   await mkdir(stage, { recursive: true });
   for (const entry of extensionFiles) {
     await cp(resolve(root, entry), resolve(stage, entry), { recursive: true });
   }
+  for (const entry of exclude) {
+    await rm(resolve(stage, entry), { force: true, recursive: true });
+  }
   await cp(resolve(root, manifestName), resolve(stage, "manifest.json"));
   execFileSync("zip", ["-q", "-r", destination, "."], { cwd: stage });
+
+  const packagedFiles = execFileSync("unzip", ["-Z1", destination], { encoding: "utf8" });
+  for (const entry of exclude) {
+    if (packagedFiles.split("\n").includes(entry)) {
+      throw new Error(`${basename(destination)} unexpectedly contains ${entry}`);
+    }
+  }
 }
 
-await makeBrowserPackage({ manifestName: "manifest.json", destination: chromiumArchive });
-await makeBrowserPackage({ manifestName: "manifest.edge.json", destination: edgeArchive });
-await makeBrowserPackage({ manifestName: "manifest.firefox.json", destination: firefoxArchive });
-await makeBrowserPackage({ manifestName: "manifest.thunderbird.json", destination: thunderbirdArchive });
+await makeBrowserPackage({ manifestName: "manifest.json", destination: chromiumArchive, exclude: ["src/background-firefox.js"] });
+await makeBrowserPackage({ manifestName: "manifest.edge.json", destination: edgeArchive, exclude: ["src/background-firefox.js"] });
+await makeBrowserPackage({ manifestName: "manifest.firefox.json", destination: firefoxArchive, exclude: ["src/background.js"] });
+await makeBrowserPackage({
+  manifestName: "manifest.thunderbird.json",
+  destination: thunderbirdArchive,
+  exclude: ["src/background.js", "src/background-firefox.js"],
+});
 
 execFileSync("zip", ["-q", "-r", marketingArchive, "."], { cwd: resolve(root, "marketing") });
 

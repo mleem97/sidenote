@@ -11,7 +11,7 @@ Everything remains in the browser profile. SideNote has no server, account, anal
 
 ## Highlights
 
-- Manifest V3 packages for Chrome/Edge 116+, Firefox 140+, and Thunderbird 128+.
+- Manifest V3 packages for Chrome/Edge 116+, Firefox 142+, and Thunderbird 128+.
 - Notes plus editable, checkable todos.
 - Global, hostname, and exact page-path scopes.
 - Local search and context filters.
@@ -28,12 +28,12 @@ Running `npm run package` creates:
 
 | Artifact | Purpose |
 | --- | --- |
-| `release/sidenote-chromium-1.3.0.zip` | Chrome/Chromium store and development package |
-| `release/sidenote-edge-1.3.0.zip` | Microsoft Edge Add-ons package |
-| `release/sidenote-firefox-1.3.0.xpi` | Unsigned Firefox package for AMO signing |
-| `release/sidenote-thunderbird-1.3.0.xpi` | Dedicated Thunderbird toolbar-popup package |
-| `release/sidenote-marketing-1.3.0.zip` | Store copy, screenshots, promo graphics, and logo kit |
-| `release/sidenote-source-1.3.0.zip` | Complete documented extension source |
+| `release/sidenote-chromium-1.3.1.zip` | Chrome/Chromium store and development package |
+| `release/sidenote-edge-1.3.1.zip` | Microsoft Edge Add-ons package |
+| `release/sidenote-firefox-1.3.1.xpi` | Unsigned Firefox package for AMO signing |
+| `release/sidenote-thunderbird-1.3.1.xpi` | Dedicated Thunderbird toolbar-popup package |
+| `release/sidenote-marketing-1.3.1.zip` | Store copy, screenshots, promos, and logo kit |
+| `release/sidenote-source-1.3.1.zip` | Complete documented extension source |
 
 ### Chromium installation
 
